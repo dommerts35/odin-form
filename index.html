@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign up for our service to realize your dreams">
+    <title>Odin - Sign Up Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-overlay">
+                <div class="logo-container">
+                    <img src="odin-lined.png" alt="Odin Logo" class="logo-img">
+                    <h1 class="logo-text">ODIN</h1>
+                </div>
+            </div>
+            <div class="photo-credit">
+                <p>Foto por <a href="https://unsplash.com/@haliewestphoto" target="_blank" rel="noopener noreferrer">Halie West</a> en <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </div>
+        </aside>
+        <main class="main-content">
+            <div class="intro-section">
+                <div class="intro-text">
+                    <br>
+                    <p class="lead-text">
+                        ¡Esto no es un servicio en línea real! Necesitas algo como esto en tu vida para ayudarte a realizar tus sueños más profundos. ¡Regístrate <em>ahora</em> para empezar!
+                    </p>
+                    <p class="sub-text">¡Tú <em>sabes</em> que quieres!</p>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-wrapper">
+                    <h2 class="form-title">¡Hagámoslo!</h2>
+                    
+                    <form id="signup-form" action="#" method="post" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">
+                                    <span class="label-text">Primer Nombre</span>
+                                    <span class="required">*</span>
+                                </label>
+                                <input type="text" id="first-name" name="first_name" required 
+                                    placeholder="Ingrese su primer nombre">
+                                <div class="error-message" id="first-name-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="last-name">
+                                    <span class="label-text">Apellido</span>
+                                    <span class="required">*</span>
+                                </label>
+                                <input type="text" id="last-name" name="last_name" required
+                                    placeholder="Ingrese su apellido">
+                                <div class="error-message" id="last-name-error"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">
+                                    <span class="label-text">Email</span>
+                                    <span class="required">*</span>
+                                </label>
+                                <input type="email" id="email" name="email" required
+                                    placeholder="tu@ejemplo.com">
+                                <div class="error-message" id="email-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">
+                                    <span class="label-text">Número de Teléfono</span>
+                                    <span class="optional">(opcional)</span>
+                                </label>
+                                <input type="tel" id="phone" name="phone"
+                                    placeholder="(123) 456-7890">
+                                <div class="error-message" id="phone-error"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="password">
+                                    <span class="label-text">Contraseña</span>
+                                    <span class="required">*</span>
+                                </label>
+                                <div class="password-input">
+                                    <input type="password" id="password" name="password" required
+                                        placeholder="Crea una contraseña segura">
+                                    <button type="button" class="toggle-password" aria-label="Show password">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <div class="error-message" id="password-error"></div>
+                                <div class="password-hint">
+                                    Debe tener al menos 8 caracteres con letras y números
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="confirm-password">
+                                    <span class="label-text">Confirmar contraseña</span>
+                                    <span class="required">*</span>
+                                </label>
+                                <div class="password-input">
+                                    <input type="password" id="confirm-password" name="confirm_password" required
+                                        placeholder="Reingresa tu contraseña">
+                                    <button type="button" class="toggle-password" aria-label="Show password">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <div class="error-message" id="confirm-password-error"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn-submit">
+                                <span>Crear cuenta</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <br>
+                    <div class="login-prompt">
+                        <p>¿Ya tienes una cuenta? <a href="#" class="login-link">Iniciar sesión</a></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
